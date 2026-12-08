@@ -1,1 +1,5 @@
-this is hospital management project
+Hospital Management System
+
+Project Status:
+1. Reception Module Completed
+2. Billing Module Completed
